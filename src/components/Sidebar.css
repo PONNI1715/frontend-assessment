@@ -1,0 +1,42 @@
+.sidebar {
+  width: 220px;
+  height: 180vh;
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-menu li {
+  margin: 10px 0;
+}
+
+.sidebar-menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  padding: 10px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100px;
+    padding: 10px;
+  }
+
+  .sidebar h3,
+  .sidebar p {
+    font-size: 12px;
+  }
+}
